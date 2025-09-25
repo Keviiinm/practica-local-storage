@@ -37,6 +37,14 @@ formulario.addEventListener("submit", (e)=> {
         cupo: cupo
     }
     localStorage.setItem("curso", JSON.stringify(nuevoCurso));
+    const cursoCreado = localStorage.getItem("curso")
+    
+        const objetoCurso = JSON.parse(cursoCreado)
+        mensaje.style.whiteSpace = "pre-line";
+        mensaje.innerHTML = "\n Curso: " + objetoCurso.curso + "\n Profesor: " + objetoCurso.profesor + "\n Precio: " + objetoCurso.precio + "\n Ciudad: " + objetoCurso.ciudad + "\n Cupo: " + objetoCurso.cupo;
+    
+
+
     formulario.reset ();
          
 });
@@ -51,87 +59,12 @@ document.addEventListener("DOMContentLoaded", () => {
    
 })
 
+btnBorrar.addEventListener ("click", ()=>{
+    localStorage.removeItem("curso");
+
+    mensaje.textContent=("Aqui se mostrara el curso guardado");
+
+});
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// document.addEventListener("DOMContentLoaded", () => {
-
-//     const userCreated = localStorage.getItem("usuario")
-//     if (userCreated) {
-//         usuarioCreado.textContent ="Bienvenido de nuevo" + userCreated;
-//     }
-
-// });
-
-
-// formulario.addEventListener("submit", (e)=> {
-//     e.preventDefault();
-
-//     const nombre = input.value.trim();
-
-//     if (nombre == "") {
-//         alert("ingrese el nombre en el campo")     
-//         return;
-//     }
-
-//     localStorage.setItem("usuario", nombre );
-//     saludo.textContent = "bienvenido " + nombre
-
-//     input.value= "";
-
-// });
-
-
-
-// btnBorrar.addEventListener ("click", ()=>{
-//     localStorage.removeItem("usuario");
-
-//     saludo.textContent=("Bienvenido Usuario indefinido");
-
-// });
-
-// document.addEventListener("DOMContentLoaded", () => {
-
-//     const usuario_guardado = localStorage.getItem("usuario")
-//     if (usuario_guardado) {
-//         saludo.textContent ="Bienvenido de nuevo " + usuario_guardado
-//     }
-
-// });
 
