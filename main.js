@@ -35,7 +35,10 @@ formulario.addEventListener("submit", (e)=> {
         precio: precio,
         ciudad: ciudad,
         cupo: cupo
+
     }
+
+    
     localStorage.setItem("curso", JSON.stringify(nuevoCurso));
     const cursoCreado = localStorage.getItem("curso")
     
@@ -43,8 +46,6 @@ formulario.addEventListener("submit", (e)=> {
         mensaje.style.whiteSpace = "pre-line";
         mensaje.innerHTML = "\n Curso: " + objetoCurso.curso + "\n Profesor: " + objetoCurso.profesor + "\n Precio: " + objetoCurso.precio + "\n Ciudad: " + objetoCurso.ciudad + "\n Cupo: " + objetoCurso.cupo;
     
-
-
     formulario.reset ();
          
 });

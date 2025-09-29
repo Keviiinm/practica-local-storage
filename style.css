@@ -7,13 +7,11 @@
     
 }
 
-/* ESTILO MINIMALISTA */
-body {
-    font-family: 'Arial', sans-serif;
+body {    
     background-color: #f8f9fa;
     margin: 0;
     padding: 20px;
-    line-height: 1.6;
+    overflow-x: hidden ;
 }
 
 #general {
@@ -96,3 +94,6 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+
+
